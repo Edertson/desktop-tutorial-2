@@ -1,1 +1,1 @@
-# desktop-tutorial-2
+# desktop-tutorial
